@@ -5,9 +5,28 @@
   "costumes" : [
 
   ],
-  "revision" : 1,
+  "revision" : 2,
   "schema" : 1,
   "worlds" : [
-
+    {
+      "id" : "ninja",
+      "state" : "live"
+    },
+    {
+      "id" : "galaxy",
+      "state" : "live"
+    },
+    {
+      "id" : "labyrinth",
+      "state" : "live"
+    },
+    {
+      "id" : "volcano",
+      "state" : "live"
+    },
+    {
+      "id" : "blackout",
+      "state" : "live"
+    }
   ]
 }
